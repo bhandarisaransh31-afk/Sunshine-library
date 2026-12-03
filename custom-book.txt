@@ -1,0 +1,11 @@
+A Book About You
+
+Your story begins here.
+
+Replace this placeholder with your own writing. Keep the title on the first line; everything after it becomes the book's contents.
+
+Chapter One
+Write your first chapter here.
+
+Chapter Two
+Continue your story here.
